@@ -111,7 +111,7 @@ status:      "Always learning, experimenting, and building new things 🚀"
 <div align="center">
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=stevenkl666&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=020617&title_color=00D9FF&icon_color=00D9FF&text_color=FFFFFF&ring_color=00D9FF&cache_seconds=21600" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=stevenkl666&layout=compact&langs_count=10&hide_border=true&bg_color=020617&title_color=00D9FF&text_color=FFFFFF&cache_seconds=21600" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=stevenkl666&layout=donut-vertical&langs_count=8&title=Most%20Used%20Languages&hide_border=true&bg_color=020617&title_color=00D9FF&text_color=FFFFFF&cache_seconds=21600" />
 
 <br/>
 
