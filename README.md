@@ -117,6 +117,12 @@ status:      "Always learning, experimenting, and building new things 🚀"
 
 <img width="75%" src="https://streak-stats.demolab.com?user=stevenkl666&theme=tokyonight&hide_border=true&background=020617&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF" />
 
+<br/>
+
+<!-- Kartu bahasa dari GitHub Action (butuh workflow profile-summary-cards.yml). Ganti "nord_dark" kalau mau tema lain. -->
+<img width="49%" src="https://raw.githubusercontent.com/stevenkl666/stevenkl666/main/profile-summary-card-output/nord_dark/1-repos-per-language.svg" alt="Repos per Language" />
+<img width="49%" src="https://raw.githubusercontent.com/stevenkl666/stevenkl666/main/profile-summary-card-output/nord_dark/2-most-commit-language.svg" alt="Most Commit Language" />
+
 </div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:00D9FF,100:020617&height=2" />
