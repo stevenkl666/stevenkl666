@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=260&color=0:020617,50:082f49,100:00D9FF&text=STEVEN&fontColor=FFFFFF&fontSize=80&fontAlignY=42&animation=fadeIn&stroke=00D9FF&strokeWidth=2&desc=Software%20Engineer%20%7C%20IoT%20%7C%20Embedded%20Systems&descSize=18&descAlignY=68&descColor=00D9FF" />
+<img width="100%" src="https://raw.githubusercontent.com/stevenkl666/stevenkl666/main/assets/header.svg" alt="Steven - Software Engineer, IoT, Embedded Systems" />
 
 <a href="https://github.com/stevenkl666">
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2500&pause=1000&color=00D9FF&center=true&vCenter=true&width=800&height=50&lines=%3E+SOFTWARE+ENGINEER+%26+IoT+ENTHUSIAST;%3E+BUILDING+SOFTWARE+APPLICATIONS;%3E+EXPLORING+EMBEDDED+SYSTEMS;%3E+CONNECTING+SOFTWARE+WITH+HARDWARE;%3E+CODE.+BUILD.+INNOVATE." alt="Typing animation" />
@@ -16,7 +16,7 @@
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:00D9FF,100:020617&height=2" />
+<img width="100%" src="https://raw.githubusercontent.com/stevenkl666/stevenkl666/main/assets/divider.svg" alt="divider" />
 
 ## `01` // ABOUT ME
 
@@ -30,13 +30,9 @@ Hi! I'm **Steven**, a Software Engineering student passionate about software dev
 
 I enjoy building applications, developing backend systems, experimenting with microcontrollers, and exploring how software interacts with hardware to create innovative solutions.
 
-```yaml
-name:        Steven
-role:        Software Engineering Student
-focus:       [Backend, Mobile (Flutter), IoT, Embedded]
-hardware:    [ESP32, Arduino, Raspberry Pi]
-status:      "Always learning, experimenting, and building new things 🚀"
-```
+<div align="center">
+<img width="80%" src="https://raw.githubusercontent.com/stevenkl666/stevenkl666/main/assets/terminal.svg" alt="Terminal" />
+</div>
 
 - 💻 Software Engineering & Application Development
 - 🌐 Backend & Full-Stack Development
@@ -45,9 +41,13 @@ status:      "Always learning, experimenting, and building new things 🚀"
 - 🔌 ESP32, Arduino & Microcontroller Development
 - 🗄️ Database Design & API Development
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:00D9FF,100:020617&height=2" />
+<img width="100%" src="https://raw.githubusercontent.com/stevenkl666/stevenkl666/main/assets/divider.svg" alt="divider" />
 
 ## `02` // TECHNOLOGIES & TOOLS
+
+<div align="center">
+<img width="70%" src="https://raw.githubusercontent.com/stevenkl666/stevenkl666/main/assets/orbit.svg" alt="Tech orbit" />
+</div>
 
 > 💡 **Klik ikon** untuk membuka website / dokumentasi resminya.
 
@@ -104,7 +104,7 @@ status:      "Always learning, experimenting, and building new things 🚀"
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:00D9FF,100:020617&height=2" />
+<img width="100%" src="https://raw.githubusercontent.com/stevenkl666/stevenkl666/main/assets/divider.svg" alt="divider" />
 
 ## `03` // GITHUB STATISTICS
 
@@ -125,7 +125,7 @@ status:      "Always learning, experimenting, and building new things 🚀"
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:00D9FF,100:020617&height=2" />
+<img width="100%" src="https://raw.githubusercontent.com/stevenkl666/stevenkl666/main/assets/divider.svg" alt="divider" />
 
 ## `04` // CONTRIBUTION ACTIVITY
 
@@ -139,7 +139,7 @@ status:      "Always learning, experimenting, and building new things 🚀"
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:00D9FF,100:020617&height=2" />
+<img width="100%" src="https://raw.githubusercontent.com/stevenkl666/stevenkl666/main/assets/divider.svg" alt="divider" />
 
 ## `05` // FEATURED PROJECTS
 
@@ -158,7 +158,7 @@ status:      "Always learning, experimenting, and building new things 🚀"
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:00D9FF,100:020617&height=2" />
+<img width="100%" src="https://raw.githubusercontent.com/stevenkl666/stevenkl666/main/assets/divider.svg" alt="divider" />
 
 ## `06` // GITHUB TROPHIES
 
@@ -168,7 +168,7 @@ status:      "Always learning, experimenting, and building new things 🚀"
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:00D9FF,100:020617&height=2" />
+<img width="100%" src="https://raw.githubusercontent.com/stevenkl666/stevenkl666/main/assets/divider.svg" alt="divider" />
 
 ## `07` // CONNECT WITH ME
 
