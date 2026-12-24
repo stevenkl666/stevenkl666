@@ -14,13 +14,17 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Isi daftar project
+      - name: Isi kartu project
         env:
           TOKEN: ${{ github.token }}
           OWNER: ${{ github.repository_owner }}
         run: |
-          python3 - <<'EOF'
+          python3 - <<'PY'
           import json, os, re, urllib.request
+
+          UTAMA = ["jakarta-fair-ticketing",
+                   "Project-UAS-Pemrograman-Perangkat-Bergerak-2-",
+                   "interoperabilitas-api"]
 
           owner = os.environ["OWNER"]
           req = urllib.request.Request(
@@ -28,20 +32,24 @@ jobs:
               headers={"Authorization": "Bearer " + os.environ["TOKEN"]},
           )
           repos = json.load(urllib.request.urlopen(req))
-          repos = [r for r in repos if not r["fork"] and r["name"] != owner][:6]
+          terbaru = [r["name"] for r in repos
+                     if not r["fork"] and r["name"] != owner and r["name"] not in UTAMA][:3]
 
-          daftar = "\n".join(
-              f"- **[{r['name']}]({r['html_url']})**: {r['description'] or 'Belum ada deskripsi'}"
-              for r in repos
+          gaya = "theme=tokyonight&hide_border=true&bg_color=020617&title_color=00D9FF&text_color=FFFFFF&border_radius=10"
+          kartu = "\n".join(
+              f'<a href="https://github.com/{owner}/{n}">\n'
+              f'<img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username={owner}&repo={n}&{gaya}" />\n'
+              f'</a>'
+              for n in terbaru + UTAMA
           )
 
           isi = open("README.md", encoding="utf-8").read()
           pola = r"<!-- PROJECTS:START -->.*?<!-- PROJECTS:END -->"
           if not re.search(pola, isi, flags=re.S):
               raise SystemExit("Penanda PROJECTS tidak ditemukan di README.md")
-          blok = f"<!-- PROJECTS:START -->\n{daftar}\n<!-- PROJECTS:END -->"
+          blok = f"<!-- PROJECTS:START -->\n{kartu}\n<!-- PROJECTS:END -->"
           open("README.md", "w", encoding="utf-8").write(re.sub(pola, lambda m: blok, isi, flags=re.S))
-          EOF
+          PY
 
       - name: Commit kalau ada perubahan
         run: |
