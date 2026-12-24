@@ -145,16 +145,20 @@ I enjoy building applications, developing backend systems, experimenting with mi
 
 <div align="center">
 
+<!-- PROJECTS:START -->
+<a href="https://github.com/stevenkl666/iot-machine-monitor">
+<img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=stevenkl666&repo=iot-machine-monitor&theme=tokyonight&hide_border=true&bg_color=020617&title_color=00D9FF&text_color=FFFFFF&border_radius=10" />
+</a>
 <a href="https://github.com/stevenkl666/jakarta-fair-ticketing">
 <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=stevenkl666&repo=jakarta-fair-ticketing&theme=tokyonight&hide_border=true&bg_color=020617&title_color=00D9FF&text_color=FFFFFF&border_radius=10" />
 </a>
 <a href="https://github.com/stevenkl666/Project-UAS-Pemrograman-Perangkat-Bergerak-2-">
 <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=stevenkl666&repo=Project-UAS-Pemrograman-Perangkat-Bergerak-2-&theme=tokyonight&hide_border=true&bg_color=020617&title_color=00D9FF&text_color=FFFFFF&border_radius=10" />
 </a>
-
 <a href="https://github.com/stevenkl666/interoperabilitas-api">
 <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=stevenkl666&repo=interoperabilitas-api&theme=tokyonight&hide_border=true&bg_color=020617&title_color=00D9FF&text_color=FFFFFF&border_radius=10" />
 </a>
+<!-- PROJECTS:END -->
 
 </div>
 
