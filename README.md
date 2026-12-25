@@ -149,6 +149,12 @@ I enjoy building applications, developing backend systems, experimenting with mi
 <a href="https://github.com/stevenkl666/iot-machine-monitor">
 <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=stevenkl666&repo=iot-machine-monitor&theme=tokyonight&hide_border=true&bg_color=020617&title_color=00D9FF&text_color=FFFFFF&border_radius=10" />
 </a>
+<a href="https://github.com/stevenkl666/BacaBuku">
+<img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=stevenkl666&repo=BacaBuku&theme=tokyonight&hide_border=true&bg_color=020617&title_color=00D9FF&text_color=FFFFFF&border_radius=10" />
+</a>
+<a href="https://github.com/stevenkl666/ESP32-WiFi-Robot-Control">
+<img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=stevenkl666&repo=ESP32-WiFi-Robot-Control&theme=tokyonight&hide_border=true&bg_color=020617&title_color=00D9FF&text_color=FFFFFF&border_radius=10" />
+</a>
 <a href="https://github.com/stevenkl666/jakarta-fair-ticketing">
 <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=stevenkl666&repo=jakarta-fair-ticketing&theme=tokyonight&hide_border=true&bg_color=020617&title_color=00D9FF&text_color=FFFFFF&border_radius=10" />
 </a>
